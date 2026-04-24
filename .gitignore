@@ -1,0 +1,69 @@
+# ============================================================
+#  Android Project — Standard .gitignore
+# ============================================================
+
+# ── Gradle build artefacts ──────────────────────────────────
+*.iml
+.gradle/
+/local.properties
+/build/
+**/build/
+/captures
+.externalNativeBuild/
+.cxx/
+
+# ── Android Studio / IntelliJ IDEA ──────────────────────────
+/.idea/caches/
+/.idea/libraries/
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+/.idea/deploymentTargetSelector.xml
+/.idea/appInsightsSettings.xml
+
+# Keep these IDEA files (shared project config):
+# .idea/runConfigurations.xml  → intentionally tracked
+# .idea/compiler.xml           → intentionally tracked
+# .idea/gradle.xml             → intentionally tracked
+# .idea/misc.xml               → intentionally tracked
+# .idea/vcs.xml                → intentionally tracked
+
+# ── Sensitive / secret files ─────────────────────────────────
+# Keystore files — NEVER commit signing keys
+*.jks
+*.keystore
+keystore.properties
+release.keystore
+debug.keystore
+*.json.enc
+
+# ── OS-generated noise ───────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── Kotlin / Java / Android compiled output ──────────────────
+*.class
+*.jar
+*.aar
+*.ap_
+/app/src/*/rs/
+/app/src/*/res/raw/
+
+# ── Test results & Reports ───────────────────────────────────
+/test-results/
+/lint-results/
+*.html   # lint HTML reports
+
+# ── NDK / CMake ─────────────────────────────────────────────
+CMakeLists.txt.user
+
+# ── Kotlin incremental build cache ──────────────────────────
+.kotlin/
+
+# ── Misc ────────────────────────────────────────────────────
+*.log
+*.tmp
+*.bak
+*.swp
